@@ -1,6 +1,6 @@
 # Course Overview - ICS2O
 
-**School**: A.Y. Jackson Secondary School
+**School**: A.Y. Jackson Secondary School 
 **Department**: Business/Technology  
 **Course**: Computer Studies, Grade 10, Open Level  
 **Course Fee**: None  
