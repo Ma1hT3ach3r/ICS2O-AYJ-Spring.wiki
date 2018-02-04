@@ -10,7 +10,7 @@ Below is a listing of all the due dates for the course.  If you are submitting a
 It is **your** responsibility to hand things in on time, and you will **not** be reminded of the due dates for work.  Please organize yourself appropriately.
 
 ## Sorted by OLG
-#### Computational Analysis and Design:
+#### Computer Systems:
 | Assignment | Semester 2 |
 | ---------  | --------------------- |
 | [Computer Systems](./Hardware-Network-OS-Research-and-Report) | February 15, 2018 |
@@ -20,8 +20,11 @@ It is **your** responsibility to hand things in on time, and you will **not** be
 #### Programming Concepts
 | Assignment | Semester 2 |
 | ---------  | --------------------- |
-| [Processing - Assignment 1](./Processing-Assignment-1) | April 20, 2018 |
-| [Processing - Assignment 2](./Processing-Assignment-2) | May 25, 2018 |
+| [SDLC and Flowcharting](./SDLC-and-Flowcharting) | April 20, 2018 |
+| [Processing - Assignment 1](./Processing-Assignment-1) | May 25, 2018 |
+| [Processing - Assignment 2](./Processing-Assignment-2) | June 1, 2018 |
+| [P5.js/ JAVASCRIPT](./Javascript) | Ongoing |
+| [HTML and CSS](./HTML-and-CSS) | Ongoing |
 
 
 #### Digital Scholar
