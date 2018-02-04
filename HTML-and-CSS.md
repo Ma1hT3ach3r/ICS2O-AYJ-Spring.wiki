@@ -11,6 +11,8 @@ Create a basic HTML website with a total of **3** pages that includes the ```<p>
 
 ## Due Dates and Submission Details
 
+Prior to beginning please check your Khan Academy Account for assignments that will help you get prepared for this assignment.
+
 Please see the [due dates](./Due-Dates-and-Submission-Details) page for more details on when this is due and how to submit your work.
 
 ## Learning Goals and Success Criteria
