@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/wiki/mrseidel-classes/ICS2O/images/pattern_b.PNG
