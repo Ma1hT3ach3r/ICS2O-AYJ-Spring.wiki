@@ -14,7 +14,7 @@ It is **your** responsibility to hand things in on time, and you will **not** be
 | Assignment | Semester 2 |
 | ---------  | --------------------- |
 | [Computer Systems](./Hardware-Network-OS-Research-and-Report) | February 15, 2018 |
-| [Number Systems](./Number-Systems) | February 22, 2018 |
+| [Computer Systems](./Hardware-Network-OS-Applying-your-Knowledge) | February 22, 2018 |
 | [SDLC and Flowcharting](./SDLC-and-Flowcharting) | March 2, 2018 |
 
 #### Programming Concepts
