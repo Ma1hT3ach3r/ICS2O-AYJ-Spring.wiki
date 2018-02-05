@@ -1,7 +1,7 @@
 ## Course information
 
 * [Course Outline](./Course-Overview)
-* [Overarching Learning Goals](./images/ICS2O.jpg)
+* [Overarching Learning Goals](https://raw.githubusercontent.com/wiki/mrseidel-classes/ICS2O/images/ICS2O.jpg)
 * [Due Dates and Submission Details](./Due-Dates-and-Submission-Details)
 
 ## Assignments
