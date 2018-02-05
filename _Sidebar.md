@@ -40,4 +40,5 @@
 * [Operators](https://github.com/mrseidel-classes/ICS2O/tree/master/Example%20Programs/operators)
 * [Stroke and Fill](https://github.com/mrseidel-classes/ICS2O/tree/master/Example%20Programs/strokeAndFill)
 
-#### Khan Academy
+## Khan Academy
+* [Use of KhanAcademy.org](./khanacademy)
