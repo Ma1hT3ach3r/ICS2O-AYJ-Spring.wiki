@@ -13,7 +13,7 @@ It is **your** responsibility to hand things in on time, and you will **not** be
 #### Computer Systems:
 | Assignment | Semester 2 |
 | ---------  | --------------------- |
-| [Computer Systems](./Hardware-Network-OS-Research-and-Report) | February 15, 2018 |
+| [Hardware Network OS Research and Report](./Hardware-Network-OS-Research-and-Report) | February 25, 2018 |
 | [Computer Systems](./Hardware-Network-OS-Applying-your-Knowledge) | February 22, 2018 |
 | [SDLC and Flowcharting](./SDLC-and-Flowcharting) | March 2, 2018 |
 
