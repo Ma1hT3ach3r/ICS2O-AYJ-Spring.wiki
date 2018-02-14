@@ -1,8 +1,9 @@
 ## Task(s)
 
 1. Individually, you will be researching and presenting on one of 28 topics below.  You will become the _expert_ on the topic you've been given.  Other students will be relying on your expertise to complete the [next assignment](Hardware-Network-OS-Applying-Your-Knowledge).
-2. Presentations will be approximately 4-5 minutes long.
-3. See your teacher for topic selection process.
+2. Create website to present and explore for your presentation. Begin by making a repository on GitHub with your HTML code there and we will discuss how to use GitHub pages to host your site.
+3. Presentations will be approximately 4-5 minutes long.
+4. See your teacher for topic selection process.
 
 | Hardware |
 |---|
